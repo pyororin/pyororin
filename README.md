@@ -24,8 +24,8 @@
 <td><b><a href="https://kotodama.takesin.app/">言霊ファイト</a></b><br><sub>🟢 公開中 ・ 無料 ・ ブラウザで遊べます</sub><br><br>話した言葉がそのまま技になる、2人用の対戦格闘ゲーム。英語版の名前は <b>Wordfist</b> です。<br><br><a href="https://kotodama.takesin.app/"><img src="assets/b-kotodama.svg" alt="言霊ファイトを遊ぶ" width="132"></a> <a href="https://wordfist.takesin.app/"><img src="assets/b-wordfist.svg" alt="Play Wordfist in English" width="132"></a><br><sub><a href="https://takesin.app/kotodama">紹介ページ</a> ・ <a href="https://kotodama.takesin.app/guide">遊び方</a> ・ <a href="https://wordfist.takesin.app/en/guide">How to play</a></sub></td>
 </tr>
 <tr>
-<td width="42%"><a href="https://sumpo.takesin.app/"><img src="assets/app-sumpo.jpg" alt="Sumpo(すんぽ)の画面" width="100%"></a></td>
-<td><b><a href="https://sumpo.takesin.app/">Sumpo(すんぽ)</a></b><br><sub>🟢 公開中(α版) ・ 無料版あり ・ 登録不要</sub><br><br>図面のPDFや画像をタップすると、実寸と面積が出る計測ツール。図面はサーバーへ送られません。<br><br><a href="https://sumpo.takesin.app/"><img src="assets/b-sumpo.svg" alt="Sumpoで図面を測る" width="132"></a><br><sub><a href="https://takesin.app/sumpo">紹介ページ</a></sub></td>
+<td width="42%"><a href="https://sumpo.takesin.app/"><img src="assets/app-sumpo.jpg" alt="Sumpo(すんぽう)の画面" width="100%"></a></td>
+<td><b><a href="https://sumpo.takesin.app/">Sumpo(すんぽう)</a></b><br><sub>🟢 公開中 ・ 無料版あり ・ 登録不要</sub><br><br>図面のPDFや画像をタップすると、実寸と面積が出る計測ツール。図面はサーバーへ送られません。<br><br><a href="https://sumpo.takesin.app/"><img src="assets/b-sumpo.svg" alt="Sumpoで図面を測る" width="132"></a><br><sub><a href="https://takesin.app/sumpo">紹介ページ</a></sub></td>
 </tr>
 <tr>
 <td width="42%"><a href="https://takesin.app/sekagee"><img src="assets/app-sekagee.jpg" alt="世界征服はゲーセンからの画面" width="100%"></a></td>
