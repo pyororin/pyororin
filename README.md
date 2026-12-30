@@ -8,11 +8,30 @@
 
 <p align="center">
   <a href="#"><img src="assets/b-bbs.svg" alt="掲示板"></a>
-  <a href="https://pyororin.net/"><img src="assets/b-net.svg" alt="pyororin.net"></a>
-  <a href="mailto:contact@pyororin.net"><img src="assets/b-mail.svg" alt="管理人へメール"></a>
+  <a href="https://takesin.app/"><img src="assets/b-takesin.svg" alt="takesin.app"></a>
+  <a href="mailto:support@takesin.app"><img src="assets/b-mail.svg" alt="管理人へメール"></a>
 </p>
 
-<p align="center"><sub>Best viewed with: GitHub / 2026年版ブラウザ ・ 1024×768 以上推奨 ・ 最終更新 2026.11.01 ・ このサイトは <b>毎日更新中</b> です</sub></p>
+<p align="center"><sub>Best viewed with: GitHub / 2026年版ブラウザ ・ 1024×768 以上推奨 ・ 最終更新 2026.12.30 ・ このサイトは <b>毎日更新中</b> です</sub></p>
+
+<img src="assets/h-takesin.svg" alt="TAKESIN のゲームとアプリ" width="100%">
+
+屋号「**テイクサイン(TAKESIN)**」で、ゲームとアプリをつくっています。入口は **[takesin.app](https://takesin.app/)** です。
+
+<table>
+<tr>
+<td width="42%"><a href="https://kotodama.takesin.app/"><img src="assets/app-kotodama.jpg" alt="言霊ファイトの画面" width="100%"></a></td>
+<td><b><a href="https://kotodama.takesin.app/">言霊ファイト</a></b><br><sub>🟢 公開中 ・ 無料 ・ ブラウザで遊べます</sub><br><br>話した言葉がそのまま技になる、2人用の対戦格闘ゲーム。英語版の名前は <b>Wordfist</b> です。<br><br><a href="https://kotodama.takesin.app/"><img src="assets/b-kotodama.svg" alt="言霊ファイトを遊ぶ" width="132"></a> <a href="https://wordfist.takesin.app/"><img src="assets/b-wordfist.svg" alt="Play Wordfist in English" width="132"></a><br><sub><a href="https://takesin.app/kotodama">紹介ページ</a> ・ <a href="https://kotodama.takesin.app/guide">遊び方</a> ・ <a href="https://wordfist.takesin.app/en/guide">How to play</a></sub></td>
+</tr>
+<tr>
+<td width="42%"><a href="https://sumpo.takesin.app/"><img src="assets/app-sumpo.jpg" alt="Sumpo(すんぽ)の画面" width="100%"></a></td>
+<td><b><a href="https://sumpo.takesin.app/">Sumpo(すんぽ)</a></b><br><sub>🟢 公開中(α版) ・ 無料版あり ・ 登録不要</sub><br><br>図面のPDFや画像をタップすると、実寸と面積が出る計測ツール。図面はサーバーへ送られません。<br><br><a href="https://sumpo.takesin.app/"><img src="assets/b-sumpo.svg" alt="Sumpoで図面を測る" width="132"></a><br><sub><a href="https://takesin.app/sumpo">紹介ページ</a></sub></td>
+</tr>
+<tr>
+<td width="42%"><a href="https://takesin.app/sekagee"><img src="assets/app-sekagee.jpg" alt="世界征服はゲーセンからの画面" width="100%"></a></td>
+<td><b><a href="https://takesin.app/sekagee">世界征服はゲーセンから</a></b><br><sub>🟡 発売準備中 ・ iPhone / Android / Windows(Steam)</sub><br><br>弱りきった魔王軍が、ゲーセンで人々を夢中にさせて世界征服を目指す、コメディ仕立てのシミュレーションゲーム。<br><br><a href="https://takesin.app/sekagee"><img src="assets/b-sekagee.svg" alt="世界征服はゲーセンからの紹介ページ" width="132"></a><br><sub><a href="https://takesin.app/sekagee-press">記者・配信者の方へ</a></sub></td>
+</tr>
+</table>
 
 <img src="assets/h-profile.svg" alt="管理人のプロフィール" width="100%">
 
@@ -53,7 +72,7 @@
 | **2020年代前半** | SRE・Observability(SLO/SLI、異常検知)、セキュリティガバナンス |
 | **2025〜** | Go / TypeScript / Python を中心に、AIコーディングエージェントとの協働開発。生成AIの業務活用 |
 
-<img src="assets/h-works.svg" alt="作品置き場(公開中)" width="100%">
+<img src="assets/h-works.svg" alt="GitHub で公開中の作品" width="100%">
 
 | 作品 | ひとこと |
 |---|---|
@@ -73,7 +92,6 @@
 
 - 🎬 GitHub Issues を起点に、台本・立ち絵・音声・サムネイルまでAIで作る**動画制作パイプライン**
 - 📊 板情報(OBI/OFI/CVD)を使った**スキャルピングBot**と検証の仕組み
-- 📐 図面PDF/画像をタップして実寸・面積を出す Webツール [Sumpo](https://sumpo.pyororin.net/)(運用中)
 - 🧪 各種業務の自動化 など
 
 private の貢献も、右上の草にちゃんと反映しています。**ほぼ毎日、何か作っています。**
@@ -82,17 +100,18 @@ private の貢献も、右上の草にちゃんと反映しています。**ほ�
 
 <img src="assets/h-news.svg" alt="更新履歴" width="100%">
 
+- **2026.12.30** [テイクサイン(takesin.app)](https://takesin.app/) のゲームとアプリのコーナーを新設
 - **2026.11.01** ホームページを全面リニューアル(2000年代風)。公開リポジトリのREADMEも一斉に更新
 - **2026.08** 作品置き場にマジカルミライ向けゲーム企画を追加
 
 <img src="assets/h-link.svg" alt="リンク集・バナー" width="100%">
 
 <p align="center">
-  <a href="https://pyororin.net/"><img src="assets/b-net.svg" alt="pyororin.net"></a>
+  <a href="https://takesin.app/"><img src="assets/b-takesin.svg" alt="takesin.app"></a>
   <a href="#"><img src="assets/b-ai.svg" alt="AI-NATIVE"></a>
   <a href="#"><img src="assets/b-free.svg" alt="リンクフリー"></a>
   <a href="#"><img src="assets/b-bbs.svg" alt="掲示板"></a>
-  <a href="mailto:contact@pyororin.net"><img src="assets/b-mail.svg" alt="管理人へメール"></a>
+  <a href="mailto:support@takesin.app"><img src="assets/b-mail.svg" alt="管理人へメール"></a>
 </p>
 
 <p align="center"><sub>© 2026 pyororin ・ 当サイトの文章・画像の無断転載はご遠慮ください ・ お問い合わせはメールで(✉ MAIL)。掲示板は工事中です</sub></p>
