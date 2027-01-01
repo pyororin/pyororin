@@ -12,7 +12,7 @@
   <a href="mailto:support@takesin.app"><img src="assets/b-mail.svg" alt="管理人へメール"></a>
 </p>
 
-<p align="center"><sub>Best viewed with: GitHub / 2026年版ブラウザ ・ 1024×768 以上推奨 ・ 最終更新 2026.12.30 ・ このサイトは <b>毎日更新中</b> です</sub></p>
+<p align="center"><sub>Best viewed with: GitHub / 2026年版ブラウザ ・ 1024×768 以上推奨 ・ 最終更新 2027.01.01 ・ このサイトは <b>毎日更新中</b> です</sub></p>
 
 <img src="assets/h-takesin.svg" alt="TAKESIN のゲームとアプリ" width="100%">
 
@@ -22,6 +22,10 @@
 <tr>
 <td width="42%"><a href="https://kotodama.takesin.app/"><img src="assets/app-kotodama.jpg" alt="言霊ファイトの画面" width="100%"></a></td>
 <td><b><a href="https://kotodama.takesin.app/">言霊ファイト</a></b><br><sub>🟢 公開中 ・ 無料 ・ ブラウザで遊べます</sub><br><br>話した言葉がそのまま技になる、2人用の対戦格闘ゲーム。英語版の名前は <b>Wordfist</b> です。<br><br><a href="https://kotodama.takesin.app/"><img src="assets/b-kotodama.svg" alt="言霊ファイトを遊ぶ" width="132"></a> <a href="https://wordfist.takesin.app/"><img src="assets/b-wordfist.svg" alt="Play Wordfist in English" width="132"></a><br><sub><a href="https://takesin.app/kotodama">紹介ページ</a> ・ <a href="https://kotodama.takesin.app/guide">遊び方</a> ・ <a href="https://wordfist.takesin.app/en/guide">How to play</a></sub></td>
+</tr>
+<tr>
+<td width="42%"><a href="https://the-sumo.takesin.app/"><img src="assets/app-thesumo.jpg" alt="ザ・スモウの画面" width="100%"></a></td>
+<td><b><a href="https://the-sumo.takesin.app/">ザ・スモウ</a></b><br><sub>🟢 公開中 ・ 無料 ・ ブラウザで遊べます</sub><br><br>張って、投げて、最後は必殺技で屋根の上まで飛ばす、3Dの相撲アクションゲーム。<br><br><a href="https://the-sumo.takesin.app/"><img src="assets/b-thesumo.svg" alt="ザ・スモウを遊ぶ" width="132"></a><br><sub><a href="https://takesin.app/the-sumo">紹介ページ</a></sub></td>
 </tr>
 <tr>
 <td width="42%"><a href="https://sumpo.takesin.app/"><img src="assets/app-sumpo.jpg" alt="Sumpo(すんぽう)の画面" width="100%"></a></td>
@@ -100,6 +104,7 @@ private の貢献も、右上の草にちゃんと反映しています。**ほ�
 
 <img src="assets/h-news.svg" alt="更新履歴" width="100%">
 
+- **2027.01.01** 3D相撲アクション [ザ・スモウ](https://the-sumo.takesin.app/) を公開
 - **2026.12.30** [テイクサイン(takesin.app)](https://takesin.app/) のゲームとアプリのコーナーを新設
 - **2026.11.01** ホームページを全面リニューアル(2000年代風)。公開リポジトリのREADMEも一斉に更新
 - **2026.08** 作品置き場にマジカルミライ向けゲーム企画を追加
